@@ -1,7 +1,7 @@
 ### [Home](home)
 
 - [Background](Background)
-- [Get started](Get-started)
+- [Get Started](Get-started)
 
 - [Tutorials](Tutorials)
   - [Step-by-Step Tutorial](Step-by-Step-Tutorial)
