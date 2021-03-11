@@ -1,6 +1,6 @@
 # Welcome to the Hand-Redirection-Toolkit Wiki! 
 
-![HaRT Teaser](Images/HaRT_teaser.png "HaRT Teaser")
+![HaRT Teaser](uploads/HaRT_teaser.png "HaRT Teaser")
 
 Here you can find an introduction to the toolkit, documentation and guides for some scenarios. See the sidebar on the right for more information and generated class documentation.
 
