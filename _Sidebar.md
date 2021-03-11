@@ -7,7 +7,7 @@
   - [Step-by-Step Tutorial](Step-by-Step-Tutorial)
   - [Add a new Redirection Technique](Add-a-new-Redirection-Technique)
 
-- [Main Components Overview](Main-Components-Overview)
+- [Architecture](Architecture)
   - [Redirection Techniques](Redirection-Techniques)
   - [Redirection Manager](Redirection-Manager)
   - [Redirection Object](Redirection-Object)
