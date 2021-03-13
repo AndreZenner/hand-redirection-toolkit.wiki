@@ -2,7 +2,13 @@
 
 ### Introduction
 
-TODO
+Azmandian et al. created a very simple and illustrative example for understanding the concept of body warping.
+
+A real cube *A* is positioned in front of the user on a desk and a virtual cube *A'* is shifted slightly to the right. In this case, as the user reaches for the cube, to ensure that the real hand meets the real cube and the virtual hand meets the virtual cube, a redirection of the real hand to the left must be applied. A straightforward way of achieving this is to shift the entire rendering of the virtual hand to the right, which leads to the user compensating for the shift by translating the real hand in the opposite direction, i.e. to the left.
+
+Because an instantaneous shift would be directly noticeable and could disturb a user, the offset (also called warp) gets usually applied incrementally. The warp depends on the hand’s progression towards the real object.
+
+![bodyWarp](uploads/bodyWarpIntro.png)
 
 ##### Implementations
 In our toolkit, we implemented various approaches:
@@ -15,15 +21,25 @@ In our toolkit, we implemented various approaches:
 ## Azmandian et al. 
 [![Mermaidgraph Body Warping Azmandian et al.](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMxIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMxIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)
 
-To define an incremental warp that will be applied to the virtual hand, Azmandian et al. first measured the distance vector *T* between the virtual target *W_V* and the real target *W\_T*:
+To define an incremental warp that will be applied to the virtual hand, Azmandian et al. first measured the distance vector *T* between the virtual target <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+W_V" 
+alt="W_V"> and the real target <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+W_T" 
+alt="W_T">:
 
 ![formula](https://render.githubusercontent.com/render/math?math=T=W_V-W_T)
 
-The position $P_H$ of the user's physical hand is measured when body warping is activated. Azmandian et al. defined it as the warping origin *W_O*. With this, they computed the warping ratio as followed:
+The position <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_H" 
+alt="P_H"> of the user's physical hand is measured when body warping is activated. Azmandian et al. defined it as the warping origin <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+W_O" 
+alt="W_O">. With this, they computed the warping ratio as followed:
   
 ![formula](https://render.githubusercontent.com/render/math?math=\alpha=max(0,min(1,\frac{(W_T-W_O)*(P_H-W_O)}{(W_T-W_O)^2})))
 
-The final warp results from *w = T \* α*. To compute the final virtual hand position this warp gets applied to the hand position of the physical hand:*$P_H + w*
+The final warp results from *w = T \* α*. To compute the final virtual hand position this warp gets applied to the hand position of the physical hand: <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_H+%2B+w" 
+alt="P_H + w">.
 
 **Note:**
 *We fixed a typo in the formula depicted in the original paper by switching min and max.*
@@ -70,16 +86,26 @@ DOI: [10.1145/2858036.2858226](https://dl.acm.org/doi/10.1145/2858036.2858226)
 
 [![Mermaidgraph Body Warping Cheng et al.](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMyIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMyIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)
 
-Chen et al. extended Azmandian et al.’s work. To define the warping ratio, they compute the distance vector *T* between the real *P_p* and virtual target *P_v*.
+Chen et al. extended Azmandian et al.’s work. To define the warping ratio, they compute the distance vector *T* between the real <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_p" 
+alt="P_p"> and virtual target <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_v" 
+alt="P_v">.
 
 ![formula](https://render.githubusercontent.com/render/math?math=T=P_v-P_p)
 
 Then Cheng et al. gradually add this offset to the virtual hand position, depending on the distance between the real hand and the real target.
-This is the shift ratio $\alpha$, which ranges between *0* and *1* from the beginning of the redirection to a full offset *T* when the virtual hand reaches the virtual target and the real hand the real target. A fixed point *H_0* is used to define a zero warp zone, where no redirection happens, for example for the opposite direction of the actual target.
+This is the shift ratio <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Calpha" 
+alt="\alpha">, which ranges between *0* and *1* from the beginning of the redirection to a full offset *T* when the virtual hand reaches the virtual target and the real hand the real target. A fixed point <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+H_0" 
+alt="H_0"> is used to define a zero warp zone, where no redirection happens, for example for the opposite direction of the actual target.
 
 ![formula](https://render.githubusercontent.com/render/math?math=\alpha=\frac{||H_p-H_0||}{||H_p-H_0||+||H_p-P_p||})
 
-The final warp is indicated by *W = \alpha T* and needs to be added to the virtual hand position: ![formula](https://render.githubusercontent.com/render/math?math=H_v=H_p+W).
+The final warp is indicated by <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+W+%3D+%5Calpha+%2A+T" 
+alt="W = \alpha * T"> and needs to be added to the virtual hand position: ![formula](https://render.githubusercontent.com/render/math?math=H_v=H_p+W).
 
 They also implemented a zero warp distance. The general retargeting should be reduced to zero whenever the users retract their hand close to the body. So the hand retargeting starts only when the user's hand crosses a given distance *D*. Since this feature can be used with every body warping technique, users can activate the zero warp distance option for all body warping techniques.
 
@@ -131,14 +157,24 @@ Han et al. created two remapping techniques for reaching in VR:
 1. *Translational Shift*, that introduces a static offset between the virtual and physical hand.
 2. *Interpolated Reach*, that dynamically interpolates the position of the virtual hand during a reaching motion.
 
-**Translational Shift** applies a positional offset, based on the distance between the real and virtual target, to the virtual hand. This offset is applied instantly. The calculation for the virtual hand position, *P_{vh}*, using translation offset is given by:
+**Translational Shift** applies a positional offset, based on the distance between the real and virtual target, to the virtual hand. This offset is applied instantly. The calculation for the virtual hand position, <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bvh%7D" 
+alt="P_{vh}">, using translation offset is given by:
 
 ![formula](https://render.githubusercontent.com/render/math?math=P_{vh}=P_{ph}+(P_{vo}-P_{po}))
 
-Here, *P_{ph}* is the physical hand’s actual world position and *P_{po}* and *P_{vo}* are the world positions of the physical object and virtual object respectively.
+Here, <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bph%7D" 
+alt="P_{ph}"> is the physical hand’s actual world position and <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bpo%7D" 
+alt="P_{po}"> and <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bvo%7D" 
+alt="P_{vo}"> are the world positions of the physical object and virtual object respectively.
 
 **Interpolated Reach**: In addition to the Translational Shift, Interpolated Reach gradually applies an offset to the virtual hand, while the real hand is moving towards the real object. The maximum offset is reached, when the real hand meets the real object, so that the virtual hand meets the virtual object. To dynamically map the physical hand position in the real world to the offset position, the technique uses the calculated offset between the virtual object and the physical object.
-For interpolation, the virtual hand position, *P_{vh}*, is given by the following equation:
+For interpolation, the virtual hand position, <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bvh%7D" 
+alt="P_{vh}">, is given by the following equation:
 
 
 <img src=
@@ -238,11 +274,29 @@ D. T. Han, M. Suhail and E. D. Ragan, "Evaluating Remapped Physical Reach for Ha
 
 The previous hand redirection methods had the goal to warp the virtual hand such that it arrives at a target simultaneously with the real hand. Zenner and Krüger's approach, however, was developed with the goal of finding detection thresholds for hand redirection. Which means this approach does not retarget the hand towards a selected target. Instead the redirection angle can be freely chosen. This means in particular that the redirection angle is not calculated but given as a fixed value that can be applied to the virtual hand. From the movement of the physical hand and the redirection angle, a warped position for the virtual hand can then be computed. To get to this position, Zenner and Krüger projected the hand while it moves away from the warp origin onto a 2D plane, then applied the redirection angle and projected it back into 3D space. They implemented two general methods, the rotational warp and the gain warp. 
 
-The **RotationalWarp** computes a warped position for the virtual hand $\vec{p_v}$ from a given real hand position $\vec{p_r}$, the warp origin $\vec{o}$, a redirection angle $\alpha$ and a 2D plane. This plane is defined by a unit forward vector $\vec{f}$ and an orthogonal unit redirection vector $\vec{r}$. 
+The **RotationalWarp** computes a warped position for the virtual hand <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cvec%7Bp_v%7D" 
+alt="\vec{p_v}"> from a given real hand position <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cvec%7Bp_r%7D" 
+alt="\vec{p_r}">, the warp origin <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cvec%7Bo%7D" 
+alt="\vec{o}">, a redirection angle <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Calpha" 
+alt="\alpha"> and a 2D plane. This plane is defined by a unit forward vector <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cvec%7Bf%7D" 
+alt="\vec{f}"> and an orthogonal unit redirection vector <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cvec%7Br%7D" 
+alt="\vec{r}">.
 
-The \texttt{GainWarp} computes the warped position for the virtual hand by scaling the distance $\vec{d_r}$ of the hand from the warp origin. This effectively decreases/increases the movement speed of the virtual hand. 
+The **GainWarp** computes the warped position for the virtual hand by scaling the distance <img src=
+"https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cvec%7Bd_r%7D" 
+alt="\vec{d_r}"> of the hand from the warp origin. This effectively decreases/increases the movement speed of the virtual hand.
 
-Zenner and Krüger investigated thresholds for three different redirection dimensions: Horizontal, Vertical and Gain-Based. For the first two they used the Rotational Warp algorithm. The horizontal and vertical hand redirections are just special cases of the general Rotational Warp, using the the world axes to span the 2D planes. For the gain-based redirection they used the Gain Warp algorithm. Figure \ref{fig:zennerDimensions} shows these redirections in more detail.
+Zenner and Krüger investigated thresholds for three different redirection dimensions: Horizontal, Vertical and Gain-Based. For the first two they used the Rotational Warp algorithm. The horizontal and vertical hand redirections are just special cases of the general Rotational Warp, using the the world axes to span the 2D planes. For the gain-based redirection they used the Gain Warp algorithm. The figure below shows these redirections in more detail.
+
+[![ZennerDimensions](uploads/zennerDimensions.PNG "Zenner & Krüger Dimensions")](https://ieeexplore.ieee.org/document/8798143)
+
+In our toolkit the two methods are implemented which allows users to directly choose between horizontal, vertical, gain-based or custom hand redirection. For the custom hand redirection, the two vectors that span the plane can be manually added. To do so, we use a public *Transform* that can be set in the Unity Editor.
 
 ### Implementation
 ```csharp
@@ -322,20 +376,19 @@ public static Vector3 RotationalWarp(Vector3 handPosReal, Vector3 o, Vector3 f, 
 ```
 [Back to top](#body-warping)
 
-##### More information:
+**More information:**
 A. Zenner and A. Krüger, "Estimating Detection Thresholds for Desktop-Scale Hand Redirection in Virtual Reality," <br> 2019 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), Osaka, Japan, 2019, pp. 47-55, <br> 
 DOI: [10.1109/VR.2019.8798143](https://ieeexplore.ieee.org/document/8798143)
 
 ## Zenner and Krüger: Redirection Technique
-Based on Zenner & Krüger's work, we created a new redirection technique. For this we:
+Based on Zenner and Krüger's work, we created a new redirection technique. Instead of manually setting the redirection angle, we compute it and use it to retarget the virtual hand to this position. For this we:
+1. Create a 2D plane from warping origin, real target, and virtual target
+2. With these information the redirection angle can be computed. This is the angle between the physical and the virtual target.
+3. Additionally the gain factor is calculated. This is the relation between the distance of origin to the real target and the origin to the virtual target.
+4. Afterwards the redirection angle and the gain factor are applied to the position of the real and reveals the warped position of the virtual hand.
 
- 1. Create a plane from warping origin, real target, and virtual target
- 2. Calculate redirection angle (angle between real and virtual target)
- 3. Calculate gain factor (relation between the distance of origin to the real target and origin to the virtual target)
- 4. Apply redirection angle and gain factor to compute the virtual hand position
+### Implementation
 
-
-##### Implementation
 ```csharp
 public override void Init(RedirectedPrefab redirectedPrefab, Transform head)
     {
