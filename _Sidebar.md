@@ -11,7 +11,7 @@
 - [Implemented Hand Redirection Techniques](Implemented-Hand-Redirection-Techniques)
   - [Body Warping](Body-Wapring)
   - [World Warping](World-Warping)
-  - [3D Interpolation][3D-Interpolation]
+  - [3D Interpolation](3D-Interpolation)
 
 - [Tutorials](Tutorials)
   - [Step-by-Step Tutorial](Step-by-Step-Tutorial)
