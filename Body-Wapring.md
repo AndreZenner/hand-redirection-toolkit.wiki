@@ -8,7 +8,7 @@ A real cube *A* is positioned in front of the user on a desk and a virtual cube 
 
 Because an instantaneous shift would be directly noticeable and could disturb a user, the offset (also called warp) gets usually applied incrementally. The warp depends on the hand’s progression towards the real object.
 
-![bodyWarp](uploads/bodyWarpIntro.png)
+![bodyWarp](uploads/bodyWarpIntro.PNG)
 
 ##### Implementations
 In our toolkit, we implemented various approaches:
