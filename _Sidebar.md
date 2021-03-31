@@ -14,7 +14,7 @@
   - [3D Interpolation](3D-Interpolation)
 
 - [Tutorials](Tutorials)
-  - [Step-by-Step Tutorial](Step-by-Step-Tutorial)
+  - [Set Up a Redirection Scenario](Set-Up-a-Redirection-Scenario)
   - [Add a new Redirection Technique](Add-a-new-Redirection-Technique)
 
 
