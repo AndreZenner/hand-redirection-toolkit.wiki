@@ -1,7 +1,7 @@
 ## What is Hand Redirection?
 
 The goal of hand redirection is simply, to redirect a person's hand while it is in motion. In a Virtual Reality system, people can only see a virtual representation of their physical hand. Normally, this virtual hand seems to be at the exact same position as the physical hand. But we can manipulate the movement of a person's virtual hand up to a certain degree unnoticedly. This works, because if there's a mismatch between the virtual and the real world, the visual feedback dominates the human senses.
-For example, if we shift a user's virtual hand slightly to the right while it is in motion, the user wants to compensate this shift by moving the real hand further to the left side. This results in a discrepancy between the virtual and the real hand. This example leads the user's virtual hand to the right whereas the real hand moves only forwards. You can see this example in the video below. The white represents the real hand/object and green the virtual hand/object.
+For example, if we shift a user's virtual hand slightly to the right while it is in motion, the user wants to compensate this shift by moving the real hand further to the left side. This results in a discrepancy between the virtual and the real hand. This example leads the user's virtual hand to the right whereas the real hand moves only forwards. You can see this example in the video below. Blue represents the real hand/object and green the virtual hand/object.
 
 ![body_warping](uploads/backgroundHapticRetargeting.gif "body warping")
 
