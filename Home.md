@@ -2,9 +2,13 @@
 
 ![HaRT Teaser](uploads/HaRT_teaser.png "HaRT Teaser")
 
-Here you can find an introduction to the toolkit, documentation and guides for some scenarios. See the sidebar on the right for more information and generated class documentation.
+Here you can find an introduction to the toolkit, documentation, and guides for some scenarios. See the sidebar on the right for more information and generated class documentation.
 
-This toolkit was created by Hannah Kriegler as part of a Bachelor Thesis at [Saarland University](https://www.uni-saarland.de/start.html), advised by [André Zenner](https://umtl.cs.uni-saarland.de/people/andre-zenner.html).
+This toolkit was created by Hannah Kriegler as part of a Bachelor Thesis at the [Ubiquitous Media Technology Lab](https://umtl.cs.uni-saarland.de/) ([Saarland University](https://www.uni-saarland.de/start.html)), advised by [André Zenner](https://umtl.cs.uni-saarland.de/people/andre-zenner.html).
+
+# Paper
+
+We recommend getting familiar with the toolkit by reading our [CHI 2021 Late-Breaking Work paper]() ([PDF]()).
 
 # Feedback
 
