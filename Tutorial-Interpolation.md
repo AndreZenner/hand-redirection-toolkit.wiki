@@ -6,7 +6,11 @@ The Interpolation Redirection Techniques can be used to map a differently shaped
 
 For this, a few offset connection between the virtual and real-world have to be assigned. This process can be seen in the video below. Each step that is introduced in the video is explained in more detail below the video, for further help.
 
-[![Interpolation Tutorial](https://img.youtube.com/vi/2g8Gq3cslGk/0.jpg)](https://www.youtube.com/watch?v=2g8Gq3cslGk)
+### Tutorial Video: 
+
+[![Interpolation Tutorial](uploads/tutorial/tutInterpolationYT.png))](https://www.youtube.com/watch?v=2g8Gq3cslGk)
+
+This image will redirect you to the tutorial video on Youtube.
 
 ### Detail Explanation of the steps
 
