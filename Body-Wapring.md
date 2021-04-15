@@ -87,7 +87,7 @@ DOI: [10.1145/2858036.2858226](https://dl.acm.org/doi/10.1145/2858036.2858226)
 
 [![Mermaidgraph Body Warping Cheng et al.](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMyIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMyIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)
 
-Chen et al. extended Azmandian et al.’s work. To define the warping ratio, they compute the distance vector *T* between the real <img src=
+Cheng et al. extended Azmandian et al.’s work. To define the warping ratio, they compute the distance vector *T* between the real <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_p" 
 alt="P_p"> and virtual target <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_v" 
@@ -95,14 +95,14 @@ alt="P_v">.
 
 ![formula](https://render.githubusercontent.com/render/math?math=T=P_v-P_p)
 
-Then Cheng et al. gradually add this offset to the virtual hand position, depending on the distance between the real hand and the real target.
-This is the shift ratio <img src=
+To compute the virtual hand position, the algorithm by Cheng et al. then gradually adds this offset to the real hand position, depending on the distance between the real hand and the real target.
+The amount of offset applied at any given moment in time is represented by the shift ratio <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Calpha" 
-alt="\alpha">, which ranges between *0* and *1* from the beginning of the redirection to a full offset *T* when the virtual hand reaches the virtual target and the real hand the real target. A fixed point <img src=
+alt="\alpha">, which ranges between *0* (at the beginning of a redirection) to *1* (representing the full offset *T*, applied when the virtual hand reaches the virtual target and the real hand reaches the real target). <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+H_0" 
-alt="H_0"> is used to define a zero warp zone, where no redirection happens, for example for the opposite direction of the actual target.
+alt="H_0"> again describes the warping origin, i.e. the location of the real hand in the frame in which the redirection is started.
 
-![formula](https://render.githubusercontent.com/render/math?math=\alpha=\frac{||H_p-H_0||}{||H_p-H_0||+||H_p-P_p||})
+![formula](https://render.githubusercontent.com/render/math?math=\alpha=\frac{||H_p-H_0||}{||H_p-H_0|| + ||H_p-P_p||})
 
 The final warp is indicated by <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+W+%3D+%5Calpha+%2A+T" 
