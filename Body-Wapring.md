@@ -102,13 +102,13 @@ alt="\alpha">, which ranges between *0* (at the beginning of a redirection) to *
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+H_0" 
 alt="H_0"> again describes the warping origin, i.e. the location of the real hand in the frame in which the redirection is started.
 
-![formula](https://render.githubusercontent.com/render/math?math=\alpha=\frac{||H_p-H_0||}{||H_p-H_0|| + ||H_p-P_p||})
+![formula](https://render.githubusercontent.com/render/math?math=\alpha=\frac{|H_p-H_0|}{|H_p-H_0|+%2B+|H_p-P_p|})
 
 The final warp is indicated by <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+W+%3D+%5Calpha+%2A+T" 
-alt="W = \alpha * T"> and needs to be added to the virtual hand position: ![formula](https://render.githubusercontent.com/render/math?math=H_v=H_p+W).
+alt="W = \alpha * T"> and is added to the real hand position to determine the virtual hand position: ![formula](https://render.githubusercontent.com/render/math?math=H_v=H_p+%2B+W).
 
-They also implemented a zero warp distance. The general retargeting should be reduced to zero whenever the users retract their hand close to the body. So the hand retargeting starts only when the user's hand crosses a given distance *D*. Since this feature can be used with every body warping technique, users can activate the zero warp distance option for all body warping techniques.
+Cheng et al. also implemented a _zero warp distance_. The general retargeting should be reduced to zero whenever the users retract their hand close to the body. So hand retargeting starts only when the user's hand crosses a given distance *D*. Since this feature can be used with every body warping technique, users can activate the zero warp distance option for all body warping techniques.
 
 ### Implementation
 
