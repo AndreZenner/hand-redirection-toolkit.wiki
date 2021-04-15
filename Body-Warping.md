@@ -265,12 +265,15 @@ public override void ApplyRedirection(Transform realHandPos, Transform virtualHa
 ```
 
 **More information:** <br>
-D. T. Han, M. Suhail and E. D. Ragan, "Evaluating Remapped Physical Reach for Hand Interactions with Passive Haptics in Virtual Reality," <br>In IEEE Transactions on Visualization and Computer Graphics, vol. 24, no. 4, pp. 1467-1476, April 2018,<br> DOI: [10.1109/TVCG.2018.2794659](https://ieeexplore.ieee.org/document/8260974)
+D. T. Han, M. Suhail and E. D. Ragan <be>
+Evaluating Remapped Physical Reach for Hand Interactions with Passive Haptics in Virtual Reality <be>
+In IEEE Transactions on Visualization and Computer Graphics, vol. 24, no. 4, pp. 1467-1476, April 2018<be> 
+DOI: [10.1109/TVCG.2018.2794659](https://ieeexplore.ieee.org/document/8260974)
 
 
-[Back to top](#body-warping)
+[Back to top](#implementations)
 
-## Zenner and Krüger
+## Zenner and Krüger (Original Approach)
 
 [![Mermaidgraph Body Warping Zenner & Krüger](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEM0IGNsYXNzQ3VycmVudDsiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCIsInRoZW1lVmFyaWFibGVzIjp7Im5vZGVCb3JkZXIiOiIjOTQ5NDkyIiwibm9kZVRleHRDb2xvciI6IiMyNzQwNTkifX0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEM0IGNsYXNzQ3VycmVudDsiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCIsInRoZW1lVmFyaWFibGVzIjp7Im5vZGVCb3JkZXIiOiIjOTQ5NDkyIiwibm9kZVRleHRDb2xvciI6IiMyNzQwNTkifX0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
 
@@ -292,13 +295,13 @@ alt="\vec{r}">.
 
 The **GainWarp** computes the warped position for the virtual hand by scaling the distance <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+%5Cvec%7Bd_r%7D" 
-alt="\vec{d_r}"> of the hand from the warp origin. This effectively decreases/increases the movement speed of the virtual hand.
+alt="\vec{d_r}"> of the real hand from the warp origin. This effectively decreases/increases the movement speed of the virtual hand.
 
 Zenner and Krüger investigated thresholds for three different redirection dimensions: Horizontal, Vertical and Gain-Based. For the first two they used the Rotational Warp algorithm. The horizontal and vertical hand redirections are just special cases of the general Rotational Warp, using the the world axes to span the 2D planes. For the gain-based redirection they used the Gain Warp algorithm. The figure below shows these redirections in more detail.
 
 [![ZennerDimensions](uploads/zennerDimensions.PNG "Zenner & Krüger Dimensions")](https://ieeexplore.ieee.org/document/8798143)
 
-In our toolkit the two methods are implemented which allows users to directly choose between horizontal, vertical, gain-based or custom hand redirection. For the custom hand redirection, the two vectors that span the plane can be manually added. To do so, we use a public *Transform* that can be set in the Unity Editor.
+In our toolkit the two methods are implemented which allows users to directly choose between horizontal, vertical, gain-based or custom hand redirection. For the custom hand redirection, the two vectors that span the plane can be manually added. To do so, we use a public `Transform` that can be set in the Unity Editor and use its `forward` and `right` vectors as the forward and redirection vectors of the rotational warp algorithm, respectively.
 
 ### Implementation
 ```csharp
@@ -376,18 +379,20 @@ public static Vector3 RotationalWarp(Vector3 handPosReal, Vector3 o, Vector3 f, 
 
         }
 ```
-[Back to top](#body-warping)
+[Back to top](#implementations)
 
 **More information:**
-A. Zenner and A. Krüger, "Estimating Detection Thresholds for Desktop-Scale Hand Redirection in Virtual Reality," <br> 2019 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), Osaka, Japan, 2019, pp. 47-55, <br> 
+A. Zenner and A. Krüger <br>
+Estimating Detection Thresholds for Desktop-Scale Hand Redirection in Virtual Reality <be> 
+2019 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), Osaka, Japan, 2019, pp. 47-55 <be>
 DOI: [10.1109/VR.2019.8798143](https://ieeexplore.ieee.org/document/8798143)
 
-## Zenner and Krüger: Redirection Technique
-Based on Zenner and Krüger's work, we created a new redirection technique. Instead of manually setting the redirection angle, we compute it and use it to retarget the virtual hand to this position. For this we:
+## Zenner and Krüger (Target-Based Approach)
+Based on Zenner and Krüger's work, we created a new redirection technique that takes a virtual and a real target location as an input (like the other body warping techniques). Instead of manually setting the redirection angle, we compute it based on the warp origin and the targets. For this we:
 1. Create a 2D plane from warping origin, real target, and virtual target
-2. With these information the redirection angle can be computed. This is the angle between the physical and the virtual target.
+2. With this information the redirection angle can be computed. This is the angle between the physical and the virtual target.
 3. Additionally the gain factor is calculated. This is the relation between the distance of origin to the real target and the origin to the virtual target.
-4. Afterwards the redirection angle and the gain factor are applied to the position of the real and reveals the warped position of the virtual hand.
+4. Afterwards the redirection angle and the gain factor are applied simultaneously to the position of the real hand to compute the warped position of the virtual hand.
 
 ### Implementation
 
@@ -425,4 +430,4 @@ public override void Init(RedirectedPrefab redirectedPrefab, Transform head)
 ```
 
 
-[Back to top](#body-warping)
+[Back to top](#implementations)
