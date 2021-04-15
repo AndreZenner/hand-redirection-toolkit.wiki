@@ -10,7 +10,7 @@ For this, a connection between each virtual cube and the physical cube is create
 
 ### Tutorial Video: 
 
-[![Interpolation Tutorial](uploads/tutorial/tutWarpingYT.png))](https://www.youtube.com/watch?v=rjB7ODlGSHc)
+[![Interpolation Tutorial](uploads/tutorial/tutWarpingYT.png)](https://www.youtube.com/watch?v=rjB7ODlGSHc)
 
 This image will redirect you to the tutorial video on YouTube.
 
