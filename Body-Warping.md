@@ -16,7 +16,8 @@ In our toolkit, we implemented various approaches:
 - [Azmandian et al.](#azmandian-et-al)
 - [Cheng et al.](#cheng-et-al)
 - [Han et al.](#han-et-al)
-- [Zenner and Krüger (Original Approach)](#Zenner-and-Krüger-(Original-Approach))
+- [Zenner and Krüger (Original Approach)](#zenner-and-krüger-original-approach)
+- [Zenner and Krüger (Target-Based Approach)](#zenner-and-krüger-target-based-approach)
 - Zenner, Regitz, & Krüger (Blink-Suppressed Hand Redirection - coming soon)
 
 ## Azmandian et al. 
