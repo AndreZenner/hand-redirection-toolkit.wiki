@@ -39,4 +39,4 @@ This image will redirect you to the tutorial video on YouTube.
 
     4.3. Add the `RedirectionTechnique` in your scene to the `Default Redirection Technique` field.
 
-5. Hit play to start the redirection! To select a new target, hit the **spacebar**.
+5. Hit play to start the redirection! To select a new target, hit the <kbd>spacebar</kbd>.
