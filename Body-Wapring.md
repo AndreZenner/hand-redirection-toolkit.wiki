@@ -143,26 +143,27 @@ public override void ApplyRedirection(Transform realHandPos, Transform virtualHa
 
 ```
 
-**More information:**
-Lung-Pan Cheng et al.,  Sparse Haptic Proxy: Touch Feedback in Virtual Environments Using a General Passive Prop. <br>
+**More information:** <br>
+Lung-Pan Cheng et al. <br>
+Sparse Haptic Proxy: Touch Feedback in Virtual Environments Using a General Passive Prop. <br>
 In Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems (CHI ’17). ACM, New York, NY, USA, 3718–3728. <br>
 DOI: [10.1145/3025453.3025753](http://dx.doi.org/10.1145/3025453.3025753)
 
-[Back to top](#body-warping)
+[Back to top](#implementations)
 
 ## Han et al.
 [![Mermaidgraph Body Warping Han et al.](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMzIGNsYXNzQ3VycmVudDsiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCIsInRoZW1lVmFyaWFibGVzIjp7Im5vZGVCb3JkZXIiOiIjOTQ5NDkyIiwibm9kZVRleHRDb2xvciI6IiMyNzQwNTkifX0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMzIGNsYXNzQ3VycmVudDsiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCIsInRoZW1lVmFyaWFibGVzIjp7Im5vZGVCb3JkZXIiOiIjOTQ5NDkyIiwibm9kZVRleHRDb2xvciI6IiMyNzQwNTkifX0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
 
 Han et al. created two remapping techniques for reaching in VR:
 
-1. *Translational Shift*, that introduces a static offset between the virtual and physical hand.
-2. *Interpolated Reach*, that dynamically interpolates the position of the virtual hand during a reaching motion.
+1. *Translational Shift*, which introduces a static offset between the virtual and physical hand.
+2. *Interpolated Reach*, which dynamically interpolates the position of the virtual hand during a reaching motion.
 
-**Translational Shift** applies a positional offset, based on the distance between the real and virtual target, to the virtual hand. This offset is applied instantly. The calculation for the virtual hand position, <img src=
+**Translational Shift** applies a positional offset, based on the distance between the real and virtual target, to the virtual hand. This offset is applied instantly and remains constant. The calculation for the virtual hand position, <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bvh%7D" 
-alt="P_{vh}">, using translation offset is given by:
+alt="P_{vh}">, using translational shift is given by:
 
-![formula](https://render.githubusercontent.com/render/math?math=P_{vh}=P_{ph}+(P_{vo}-P_{po}))
+![formula](https://render.githubusercontent.com/render/math?math=P_{vh}=P_{ph}+%2B+(P_{vo}-P_{po}))
 
 Here, <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bph%7D" 
@@ -170,7 +171,7 @@ alt="P_{ph}"> is the physical hand’s actual world position and <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bpo%7D" 
 alt="P_{po}"> and <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bvo%7D" 
-alt="P_{vo}"> are the world positions of the physical object and virtual object respectively.
+alt="P_{vo}"> are the world positions of the physical object and virtual object, respectively.
 
 **Interpolated Reach**: In addition to the Translational Shift, Interpolated Reach gradually applies an offset to the virtual hand, while the real hand is moving towards the real object. The maximum offset is reached, when the real hand meets the real object, so that the virtual hand meets the virtual object. To dynamically map the physical hand position in the real world to the offset position, the technique uses the calculated offset between the virtual object and the physical object.
 For interpolation, the virtual hand position, <img src=
