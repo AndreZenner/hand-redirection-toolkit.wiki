@@ -11,7 +11,7 @@ Because an instantaneous shift would be directly noticeable and could disturb a 
 ![bodyWarp](uploads/bodyWarpIntro.PNG)
 
 # Implementations
-In our toolkit, we already implemented various approaches:
+In our toolkit, we implemented various approaches:
 
 - [Azmandian et al.](#azmandian-et-al)
 - [Cheng et al.](#cheng-et-al)
@@ -47,7 +47,7 @@ alt="P_H + w">.
 
 ### Implementation
 
-The implementation can be found in *_scripts/Redirection/RedirectionTechniques/BodyWarping/Azmandian_BodyWarping.cs*
+The implementation can be found in `_scripts/Redirection/RedirectionTechniques/BodyWarping/Azmandian_BodyWarping.cs`
 
 ```csharp 
 public override void Init(RedirectedPrefab redirectedPrefab, Transform head)
@@ -81,7 +81,7 @@ Mahdi Azmandian et al., Haptic Retargeting: Dynamic Repurposing of Passive Hapti
 In Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems (CHI ’16). ACM, New York, NY, USA, 1968–1979. <br>
 DOI: [10.1145/2858036.2858226](https://dl.acm.org/doi/10.1145/2858036.2858226)
 
-[Back to top](#body-warping)
+[Back to top](#implementations)
 
 ## Cheng et al.
 
