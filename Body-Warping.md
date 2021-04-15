@@ -173,7 +173,7 @@ alt="P_{po}"> and <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bvo%7D" 
 alt="P_{vo}"> are the world positions of the physical object and virtual object, respectively.
 
-**Interpolated Reach**: In addition to the Translational Shift, Interpolated Reach gradually applies an offset to the virtual hand, while the real hand is moving towards the real object. The maximum offset is reached, when the real hand meets the real object, so that the virtual hand meets the virtual object. To dynamically map the physical hand position in the real world to the offset position, the technique uses the calculated offset between the virtual object and the physical object.
+**Interpolated Reach**: In addition to the Translational Shift, Interpolated Reach gradually applies an offset to the virtual hand, while the real hand is moving towards the real object. The maximum offset is reached when the real hand meets the real object so that the virtual hand meets the virtual object. To dynamically map the physical hand position in the real world to the offset position, the technique uses the calculated offset between the virtual object and the physical object.
 For interpolation, the virtual hand position, <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+P_%7Bvh%7D" 
 alt="P_{vh}">, is given by the following equation:
@@ -188,16 +188,16 @@ alt="P_{vh} =
     \end{cases}
 ">
 
-Whereas <img src=
+Where <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+1+-+%5Cfrac%7BD%7D%7BB%7D" 
-alt="1 - \frac{D}{B}"> is the offset control value. It determines how much of the offset is applied to the virtual hand. And *D* is the distance between the physical object and physical hand. <br>
+alt="1 - \frac{D}{B}"> is the offset control value. It determines how much of the offset is applied to the virtual hand. And *D* is the distance between the physical object and the physical hand. <br>
 By moving the hand closer to the real object, *D* approaches *0*. The range in which the interpolation is applied is determined by the constant interpolation boundary *B*:
 
 <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+B%3D%7CP_%7Bpo%7D-P_%7Bph%7D%7C%2BC" 
 alt="B=|P_{po}-P_{ph}|+C">
 
-From the initial distance between the physical hand and physical object, plus a small buffer value *C*, results the boundary offset. This additional buffer *C* ensures that the hand remains within the interpolation range regardless of the initially hand movement. Their implementation uses *C=0.1* metres. If the buffer is not used, the hand would start at the furthest edge of the boundary region and there is a possibility that the user would reach in a direction away from the effective range, missing the object completely as the offset is not applied. If <img src=
+The interpolation boundary results from the initial distance between the physical hand and the physical object, plus a small buffer value *C*. This additional buffer *C* ensures that the hand remains within the interpolation range regardless of the initial hand movement. Their implementation uses *C=0.1* meters. If the buffer is not used, the hand would start at the furthest edge of the boundary region and there is a possibility that the user would reach in a direction away from the effective range, missing the object completely as the offset is not applied. If <img src=
 "https://render.githubusercontent.com/render/math?math=%5Cdisplaystyle+D+%5Cgeq+B" 
 alt="D \geq B">, then the hand is outside the area of influence, so the virtual hand returns to a one-to-one mapping with the physical hand.
 
@@ -264,7 +264,7 @@ public override void ApplyRedirection(Transform realHandPos, Transform virtualHa
 
 ```
 
-**More information:**
+**More information:** <br>
 D. T. Han, M. Suhail and E. D. Ragan, "Evaluating Remapped Physical Reach for Hand Interactions with Passive Haptics in Virtual Reality," <br>In IEEE Transactions on Visualization and Computer Graphics, vol. 24, no. 4, pp. 1467-1476, April 2018,<br> DOI: [10.1109/TVCG.2018.2794659](https://ieeexplore.ieee.org/document/8260974)
 
 
