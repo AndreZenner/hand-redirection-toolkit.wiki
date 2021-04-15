@@ -16,7 +16,7 @@ In our toolkit, we implemented various approaches:
 - [Azmandian et al.](#azmandian-et-al)
 - [Cheng et al.](#cheng-et-al)
 - [Han et al.](#han-et-al)
-- [Zenner & Krüger](#zenner-and-krüger)
+- [Zenner and Krüger (Original Approach)](#Zenner-and-Krüger-(Original-Approach))
 - Zenner, Regitz, & Krüger (Blink-Suppressed Hand Redirection - coming soon)
 
 ## Azmandian et al. 
