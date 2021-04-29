@@ -418,15 +418,15 @@ public override void Init(RedirectedPrefab redirectedPrefab, Transform head)
         gainFactor = (originToVirtualTarget.magnitude / originToRealTarget.magnitude);
     }
     
-    public override void ApplyRedirection(Transform realHandPos, Transform virtualHandPos, Transform warpOrigin, RedirectedPrefab target,
+    public override void ApplyRedirection(Transform realHandPos, Transform virtualHandPos, Transform warpOrigin, RedirectionObject target,
         Transform bodyTransform)
     {
         // compute rotational warp
         var warp = Zenner_BodyWarping.RotationalWarp(realHandPos.position, warpOrigin.position,forward, redirection, redirectionAngleAlpha);
         // compute gain factor
-        var gain = Zenner_BodyWarping.GainWarp(realHandPos.position, warpOrigin.position, this.gainFactor) * Mathf.Deg2Rad;
+        var gain = Zenner_BodyWarping.GainWarp(warp, warpOrigin.position, this.gainFactor);
         // apply it to virtual hand
-        virtualHandPos.position = warp + gain;
+        virtualHandPos.position = gain;
     }
 ```
 
