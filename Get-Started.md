@@ -1,15 +1,17 @@
-In this section, we will give you a very short introduction into the toolkit by guiding you to get started with a simple test redirection scenario. If you want to create your own redirection scenario or test a new redirection algorithm you will find more help in the [Tutorial](Tutorials) section. But we recommend you to start with this short and quick introduction.
+In this section, we will give you a very short introduction to the toolkit by guiding you to get started with a simple test redirection scenario. If you want to create your own redirection scenario or test a new redirection algorithm you will find more help in the [Tutorial](Tutorials) section. But we recommend you to start with this short and quick introduction.
 
 # Requirements
 
-TODO
+- Unity Version 2019.4 (recommended)
+- The HaRT_core package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
+- The [Unity Steam VR Package](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647#content) and install the [Unity Steam VR Modules](https://valvesoftware.github.io/steamvr_unity_plugin/)
+- Optional if used with Leap Motion: The [Unity Leap Modules](https://developer.leapmotion.com/unity) ([Additional help](https://leapmotion.github.io/UnityModules/index.html))
 
 # Get Started with Our Test Scene
 
 #### Import Package
 
-- Download the HaRT_core package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
-- Create a new Unity project (2019.4 recommended)
+- Create a new Unity project
 - Import the HaRT_core Unity package: Asset->Import->CustomPackage -> HaRT_core
 
 #### Set Up your project
@@ -55,16 +57,19 @@ You can now continue with more [Tutorials](Tutorials) or try to play with some s
 
 ### Steam VR
 
-**Import Package**
-
-- Download the [Unity Steam VR Package](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647#content) and install the [Unity Steam VR Modules](https://valvesoftware.github.io/steamvr_unity_plugin/) 
-- Download the HaRT_VR package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
-- Import the HaRT_VR Unity package: Asset->Import->CustomPackage -> HaRT_VR
+The HaRT_core package includes all important files to run the toolkit with or without VR. To use all example scenes, EITHER place the **[CameraRig]** prefab from the SteamVR UnityPackage as a child object to the HaRT_core game object OR
+- Go to /ExampleScenes/VR and open BlockIllusionExample_VR.unity
+- Go to the RedirectionManager and select Leap as Movement Option
+![VR selection](uploads/tutorial/tut_SelectVRMovement.gif)
+- Hit Play and redirect!
 
 ### Leap Motion
 
-**Import Package**
+- Make sure you have finished the *Get Started* section above successfully
 - Download and install the [Unity Leap Modules](https://developer.leapmotion.com/unity) ([Additional help](https://leapmotion.github.io/UnityModules/index.html))
-- For our toolkit, the leap core package is enough
-- Download the HaRT_leap package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
-- Import the hrt_leap Unity package: Asset->Import->CustomPackage -> HaRT_leap
+- Download the HaRT_Leap package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
+- Import the hrt_Leap Unity package into your existent Unity project: Asset->Import->CustomPackage -> HaRT_Leap
+- Go to /ExampleScenes/ and open the LeapMotionExample.unity
+- Go to the RedirectionManager and select Leap as Movement Option
+![Leap selection](uploads/tutorial/tut_SelectLeapMovement.gif)
+- Hit Play and redirect!
