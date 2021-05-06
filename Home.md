@@ -8,7 +8,7 @@ This toolkit was created by Hannah Kriegler as part of a Bachelor Thesis at the 
 
 # Paper
 
-We recommend getting familiar with the toolkit by reading our [CHI 2021 Late-Breaking Work paper]() ([PDF]()).
+We recommend getting familiar with the toolkit by reading our [CHI 2021 Late-Breaking Work paper](https://doi.org/10.1145/3411763.3451814) and exploring this wiki.
 
 # Feedback
 
