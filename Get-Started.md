@@ -59,7 +59,7 @@ You can now continue with more [Tutorials](Tutorials) or try to play with some s
 
 The HaRT_core package includes all important files to run the toolkit with or without VR. To use all example scenes, EITHER place the **[CameraRig]** prefab from the SteamVR UnityPackage as a child object to the HaRT_core game object OR
 - Go to /ExampleScenes/VR and open BlockIllusionExample_VR.unity
-- Go to the RedirectionManager and select Leap as Movement Option
+- Go to the RedirectionManager and select "VR" as Movement Option
 ![VR selection](uploads/tutorial/tut_SelectVRMovement.gif)
 - Hit Play and redirect!
 
