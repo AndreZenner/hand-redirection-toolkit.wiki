@@ -78,7 +78,10 @@ To add VR support to a scene that already works without VR, perform the followin
 -  Select the `Model` GameObjects under `Controller (right)` and `Controller (left)` in the `[CameraRig]` and set the `Shader` in the `SteamVR_Render_Model` component to `Standard` (instead of `None`; see also [here](https://github.com/AndreZenner/hand-redirection-toolkit/wiki/Common-Issues))
 - Select the `RedirectionManager` (child of the `HaRT_core` GameObject) and set the `Tracked Hand` in the `Movement Controller` to the GameObject representing your tracked controller/hand (for example: `Controller (right)`)
 - Save the scene
-- Hit Play and redirect!
+- Hit Play 
+_Important: after starting the scene, please remember to switch the `Movement` option in the `Redirection Manager` to `VR` (instead of `Mouse`). Currently, this needs to be done each time you start the scene but we are working on a more elegant solution right now._
+- Hit spacebar to activate the redirection if it is one of our example scenes
+- Redirect in VR!
 
 ### Leap Motion
 
@@ -88,9 +91,6 @@ To add VR support to a scene that already works without VR, perform the followin
 - Download the HaRT_Leap package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
 - Import the hrt_Leap Unity package into your existent Unity project: Asset->Import->CustomPackage -> HaRT_Leap
 - Go to /ExampleScenes/ and open the LeapMotionExample.unity
+- Hit Play
 - Go to the RedirectionManager and select Leap as Movement Option
 ![Leap selection](uploads/tutorial/tut_SelectLeapMovement.gif)
-- Hit Play
-_Important: after starting the scene, please remember to switch the `Movement` option in the `Redirection Manager` to `VR` (instead of `Mouse`). Currently, this needs to be done each time you start the scene but we are working on a more elegant solution right now._
-- Hit spacebar to activate the redirection if it is one of our example scenes
-- Redirect in VR!
