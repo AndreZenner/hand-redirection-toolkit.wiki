@@ -57,10 +57,27 @@ You can now continue with more [Tutorials](Tutorials) or try to play with some s
 
 ### Steam VR
 
-The HaRT_core package includes all important files to run the toolkit with or without VR. To use all example scenes, EITHER place the **[CameraRig]** prefab from the SteamVR UnityPackage as a child object to the HaRT_core game object OR
-- Go to /ExampleScenes/VR and open BlockIllusionExample_VR.unity
-- Go to the RedirectionManager and select "VR" as Movement Option
+The HaRT_core package includes all important files to run the toolkit with or without VR.
+
+To use the toolkit in VR:
+
+**Option 1:**
+
+Use one of the VR example scenes as a starting point, for example `/ExampleScenes/VR/BlockIllusionExample_VR.unity`.
+
+_Important: after starting the scene, please remember to switch the `Movement` option in the `Redirection Manager` to `VR` (instead of `Mouse`). Currently, this needs to be done each time you start the scene but we are working on a more elegant solution right now._
+
 ![VR selection](uploads/tutorial/tut_SelectVRMovement.gif)
+
+**Option 2:**
+
+To add VR support to a scene that already works without VR, perform the following steps:
+- Open the scene
+- Add SteamVR's `SteamVR/Prefabs/[CameraRig]` to the scene by dragging & dropping it into the hierarchy
+- Navigate to the `Camera` in the `[CameraRig]` and deselect under `Culling Mask` both `Physical->Hand` and `Physical->Object` (unless you want to render physical objects in the VR view for debugging purposes).
+-  Select the `Model` GameObjects under `Controller (right)` and `Controller (left)` in the `[CameraRig]` and set the `Shader` in the `SteamVR_Render_Model` component to `Standard` (instead of `None`; see also [here](https://github.com/AndreZenner/hand-redirection-toolkit/wiki/Common-Issues))
+- Select the `RedirectionManager` (child of the `HaRT_core` GameObject) and set the `Tracked Hand` in the `Movement Controller` to the GameObject representing your tracked controller/hand (for example: `Controller (right)`)
+- Save the scene
 - Hit Play and redirect!
 
 ### Leap Motion
@@ -73,4 +90,7 @@ The HaRT_core package includes all important files to run the toolkit with or wi
 - Go to /ExampleScenes/ and open the LeapMotionExample.unity
 - Go to the RedirectionManager and select Leap as Movement Option
 ![Leap selection](uploads/tutorial/tut_SelectLeapMovement.gif)
-- Hit Play and redirect!
+- Hit Play
+_Important: after starting the scene, please remember to switch the `Movement` option in the `Redirection Manager` to `VR` (instead of `Mouse`). Currently, this needs to be done each time you start the scene but we are working on a more elegant solution right now._
+- Hit spacebar to activate the redirection if it is one of our example scenes
+- Redirect in VR!
