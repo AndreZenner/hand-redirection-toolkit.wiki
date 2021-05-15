@@ -67,6 +67,7 @@ The HaRT_core package includes all important files to run the toolkit with or wi
 
 - Make sure you have finished the *Get Started* section above successfully
 - Download and install the [Unity Leap Modules](https://developer.leapmotion.com/unity) ([Additional help](https://leapmotion.github.io/UnityModules/index.html))
+- Import the `Core.unitypackage` that you downloaded from Leap
 - Download the HaRT_Leap package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
 - Import the hrt_Leap Unity package into your existent Unity project: Asset->Import->CustomPackage -> HaRT_Leap
 - Go to /ExampleScenes/ and open the LeapMotionExample.unity
