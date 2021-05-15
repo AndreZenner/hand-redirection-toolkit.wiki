@@ -19,3 +19,5 @@
 - [Visualizations](Visualizations)
 
 - [Common Issues](Common-Issues)
+
+- [Contributing to the HaRT](Contributing)
