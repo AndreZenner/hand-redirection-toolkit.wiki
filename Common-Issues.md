@@ -1,4 +1,4 @@
-# When I import SteamVR, the VR controllers are rendered in pink/mangenta
+### When I import SteamVR, the VR controllers are rendered in pink/mangenta
 
 **Problem:**
 When importing the SteamVR Unity package into this repository's Unity project, or into your own Unity project that uses HaRT, it might happen that the VR controllers are rendered in pink/mangenta.
