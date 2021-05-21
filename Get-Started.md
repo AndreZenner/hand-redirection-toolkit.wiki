@@ -94,3 +94,18 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 - Hit Play
 - Go to the RedirectionManager and select Leap as Movement Option
 ![Leap selection](uploads/tutorial/tut_SelectLeapMovement.gif)
+
+
+### Blink-Suppressed Hand Redirection (VR Example with SRAnipal)
+
+- Make sure you have finished the Get Started and Steam VR section above successfully (Imported HaRT_core package and SteamVR Plugin from AssetStore)
+- Install SRAnipalInstaller and download the SDK: Follow the instructions (https://developer.vive.com/resources/vive-sense/sdk/vive-eye-and-facial-tracking-sdk/) or download the files directly (https://forum.vive.com/topic/5642-sranipal-getting-started-steps/)
+- Download the HaRT_VR_BlinkSuppressedHandRedirection package
+- Import the HaRT_VR_BlinkSuppressedHandRedirection Unity package into your existent Unity project: Asset->Import->CustomPackage -> HaRT_VR_BlinkSuppressedHandRedirection
+
+
+Now you can either:
+- Run the example scene at Assets -> Example Scenes -> VR -> BlinkSuppressedHandRedirection
+- Add the BodyWarping_Zenner_Regitz_Krueger_BSHR Prefab to your scene. Make the following changes to the BlinkDetection Script in the Inspector: Select a camera (e.g. HaRT_VR -> [CameraRig] -> Camera) and a virtual hand (e.g. HaRT_VR -> Player -> VirtualHand -> SimulatedHand -> hands:r_hand_world -> hands:b_r_hand)
+
+For further options and settings please see the tooltips on the blink-related scripts (e.g. `BlinkDetector.cs` and the redirection script).
