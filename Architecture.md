@@ -24,7 +24,7 @@ Each mapping of a virtual to a real object is represented by a `Redirection Obje
 
 ### Redirection Technique
 
-The *Hand Redirection Techniques* are implemented as individual scripts. For more information on the internal inheritance structure, please visit the corresponding [Wiki Page about Redirection Techniques](Redirection-Techniques).
+The *Hand Redirection Techniques* are implemented as individual scripts. For more information on the internal inheritance structure, please visit the corresponding [Wiki Page about Redirection Techniques](Implemented-Hand-Redirection-Techniques).
 
 ### The Flow of a Redirection
 
