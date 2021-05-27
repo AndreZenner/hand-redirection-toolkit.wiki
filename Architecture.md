@@ -32,7 +32,7 @@ The *Hand Redirection Techniques* are implemented as individual scripts. For mor
 
 ## Movement Component
 
-The *Movement Component* handles the user's motion input. The toolkit is designed to work with the widely-used SteamVR platform, supporting HTC Vive and Oculus Rift (see more information on [Compability](Compatibility)). Additionally, the user's hands can be tracked with Leap Motion.
+The *Movement Component* handles the user's motion input. The toolkit is designed to work with the widely-used SteamVR platform, supporting HTC Vive and Oculus Rift. Additionally, the user's hands can be tracked with Leap Motion.
 
 The toolkit can also simulate user movements by using only a mouse and keyboard as an input device. This simulation can be practical for quick testing or while creating novel Hand Redirection concepts. The manual movement input overview can be found below.
 
