@@ -430,5 +430,83 @@ public override void Init(RedirectedPrefab redirectedPrefab, Transform head)
     }
 ```
 
+## Blink-Suppressed Hand Redirection Algorithm by Zenner, Regitz, Krüger
+  
+Blink-Suppressed Hand Redirection (BSHR) is based on the body-warping algorithm by Cheng et al. Similar to the algorithm by Cheng et al., BSHR continuously increases the hand offset when eyes are open. However, the continuous shift of the virtual hand is only applied below detection thresholds. When the user closes their eyes, an additional, instantaneous shift is added to the virtual hand position.
+
+[Click here to see a video about the technique](https://youtu.be/-NuaQnvyV_8)
+
+<p align="center">
+  <img width="400"  src="uploads/Paper-BSHR-Figure3.PNG">
+</p>
+
+### How the algorithm works
+For all the details about the technique, please see the description in the [paper](https://umtl.cs.uni-saarland.de/research/projects/blink-suppressed-hand-redirection.html).
+
+In summary, the algorithm works as follows:
+- BSHR redirects the user starting at an origin location `O`.
+- Initially, a dummy location `P'` is computed:
+    - `P'` is defined as the closest point to the physical target `P` that lies on the direct connection of the virtual target `V` and `P` but still is inside the unnoticeability area.
+    - The unnoticeability range encompasses all real positions around `V` reachable with the real hand without exceeding any of the detection thresholds for either (a) redirection angle (`βmax`) or (b) minimum (`gmin`) or (c) maximum (`gmax`) gain
+    - Based on the findings by Zenner and Krueger [2], detection thresholds are: `βmax` = 4.5°; `gmin` = real / virtual = 0.94; `gmax` = 1.14
+- The main loop function re-computes the virtual hand position `Hv` (see formula (1)):
+    - Similarly to Cheng et al., a warp vector `W` is calculated, which represents the offset of the virtual hand from the real hand at position `Hp` (2)
+    - When the user hasn't blinked yet, the real hand is continuously redirected towards the dummy location `P'`
+    - Once a valid eye blink is detected, the remaining distance from `P` to `P'` is instantaneously added to the hand offset (4)
+
+<p align="center">
+  <img width="460"  src="uploads/Paper-BSHR-Algorithm.PNG">
+</p>
+
+### Implementation
+```csharp
+public override void Init(RedirectionObject redirectionObject, Transform head, Vector3 warpOrigin)
+    {
+
+        v = redirectionObject.GetVirtualTargetPos();         // Virtual Target V
+        p = redirectionObject.GetRealTargetPos();            // Real Target P
+        o = warpOrigin;                                      // Origin O
+
+        ov = v - o;                     // Vector origin O -> virtual target V
+        op = p - o;                     // Vector origin O -> real target P
+        vp = p-v;                       // Vector real target P -> virtual target V
+        b = Vector3.zero;               // offset vector is set to 0 at the start
+ 
+        ComputeDummyTarget();
+        vp_ = p_ - v;
+         
+        GetComponent<BlinkDetector>().running = true;
+        GetComponent<BlinkDetector>().validBlinkDetected = false;
+
+    }
+
+    public override void ApplyRedirection(Transform realHandPos, Transform virtualHandPos, Transform warpOrigin, RedirectionObject target,
+        Transform bodyTransform)
+    {
+        if (GetComponent<BlinkDetector>().validBlinkDetected) b = p_ - p;
+  
+        float ds = ((realHandPos.position + b) - warpOrigin.position).magnitude;
+        float dp = ((realHandPos.position + b) - p_).magnitude;
+
+        float alpha = ds / (ds + dp);
+        Vector3 w = alpha * (v - p_) + b;
+
+        virtualHandPos.position = realHandPos.position + w; 
+    }
+
+    ...
+}
+```
+
+**How to integrate the technique into the Unity Project:**
+
+Please see instructions on the Get Started Page: [Blink-Suppressed Hand Redirection](Get-started#GetStarted__BSHR) 
+
+
+**More information:**
+
+[1] A. Zenner, K. P. Regitz and A. Krüger, "Blink-Suppressed Hand Redirection," 2021 IEEE Virtual Reality and 3D User Interfaces (VR), 2021, pp. 75-84, doi: https://doi.org/10.1109/VR50410.2021.00028
+
+[2] A. Zenner and A. Krüger, "Estimating Detection Thresholds for Desktop-Scale Hand Redirection in Virtual Reality," 2019 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), 2019, pp. 47-55, doi: 10.1109/VR.2019.8798143.
 
 [Back to top](#implementations)
