@@ -93,7 +93,8 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 - Import the hrt_Leap Unity package into your existent Unity project: Asset->Import->CustomPackage -> HaRT_Leap
 - Go to /ExampleScenes/ and open the LeapMotionExample.unity
 - Hit Play
-- Go to the RedirectionManager and select Leap as Movement Option
+
+_Important: after starting the scene, please remember to switch the `Movement` option in the `Redirection Manager` to `LeapMotion` (instead of `Mouse`). Currently, this needs to be done each time you start the scene but we are working on a more elegant solution right now._
 ![Leap selection](uploads/tutorial/tut_SelectLeapMovement.gif)
 
 
