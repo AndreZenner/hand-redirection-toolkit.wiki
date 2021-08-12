@@ -125,13 +125,21 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 
 ## Idea
 
-The idea is to be able to track the hand movement using a vive tracker. Therefore you need a tracker and another controller with a touchpad. Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. Once you started the scene you touch the touchpad of the controller with the fingertip of your index finger. The calibration starts automatically. 
+The idea is to be able to track the hand movement using a vive tracker. Therefore you need a tracker and another controller with a touchpad. For the tracker setup look below. Once you started the scene you touch the touchpad of the controller with the fingertip of your index finger. The calibration starts automatically. Repeat the last step until the virtual hand seems to fit to your own hand.  
 ## Setup: Unity Scene
-First you need to import the Vive Input Utility Plugin from the Asset Store. 
-[Vive Input Utility Plugin](https://assetstore.unity.com/packages/tools/integration/vive-input-utility-64219/)
-[Developer Vive Page](https://developer.vive.com/resources/vive-sense/sdk/vive-eye-and-facial-tracking-sdk/)
-## Setup: Tracker on hand
+- Make sure you have finished the *Get Started* section above successfully (incl. SteamVR SDK imported into your project)
+- Open the HandCalibration_BodyWarping_VR scene (Assets/ExampleScenes/VR).
+- Import the 
+[Vive Input Utility Plugin](https://assetstore.unity.com/packages/tools/integration/vive-input-utility-64219) from the Asset Store into your project.
+- Go to the Project Settings, int the left menu at the bottom you find the XR Plugin Management. Click on 'Install XR Plugin Management'. On the following requests:
+   - delete the incompatible versions of Occulus and OpenVR
+   - install Unity XR
+   - generate the action sets for htc_viu (save and generate)
+- restart the unity editor
+Now your scene should be ready to go. Also take a look at the tracker setup below.
 
+## Setup: Tracker on hand
+Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. 
 ![Hand with Vive Tracker](uploads/hand-with-tracker.jpg)
 
 
