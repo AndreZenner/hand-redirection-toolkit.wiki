@@ -119,3 +119,7 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 <p>
   <img width="360"  src="uploads/BodyWarping_Zenner_Regitz_Krueger_BSHR.PNG">
 </p>
+
+### <a name="GetStarted__TrackerHandCalibration"></a> Tracking the Hand with a Vive Tracker (with Vive Input Utility)
+
+![Hand with Vive Tracker](uploads/hand-with-tracker.jpg)
