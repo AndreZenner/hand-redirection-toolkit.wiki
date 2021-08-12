@@ -128,7 +128,8 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 The idea is to be able to track the hand movement using a vive tracker. Therefore you need a tracker and another controller with a touchpad. Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. Once you started the scene you touch the touchpad of the controller with the fingertip of your index finger. The calibration starts automatically. 
 ## Setup: Unity Scene
 First you need to import the Vive Input Utility Plugin from the Asset Store. 
-[Vive Input Utility Plugin] (https://assetstore.unity.com/packages/tools/integration/vive-input-utility-64219)
+[Vive Input Utility Plugin](https://assetstore.unity.com/packages/tools/integration/vive-input-utility-64219/)
+[Developer Vive Page](https://developer.vive.com/resources/vive-sense/sdk/vive-eye-and-facial-tracking-sdk/)
 ## Setup: Tracker on hand
 
 ![Hand with Vive Tracker](uploads/hand-with-tracker.jpg)
