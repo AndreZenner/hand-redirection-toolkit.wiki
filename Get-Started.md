@@ -137,11 +137,11 @@ The idea is to be able to track the hand movement using a vive tracker. This add
 - restart the unity editor
 Now your scene should be ready to go. Also take a look at the tracker setup below.
 
-### Setup: Tracker on hand
+### Setup: Tracker on Hand
 Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. 
 ![Hand with Vive Tracker](uploads/hand-with-tracker.jpg)
 
-### variables
+### Variables
 - Object To Calibrate: the GameObject which you want to calibrate, in our case the child RightHand of RealHand
 (Important: the pivot has to be at the fingertip of the index finger, that is why we used Right Hand instead of Real Hand)
 - Simulated Hand: The GameObject which is the 'matching' component in the virtual world to the Object To Calibrate (in our example: SimulatedHand)
@@ -155,7 +155,7 @@ If not selected, the tracker on the back of the hand will be visible at all time
 - Position Accuracy: While calibration it measures the difference between the current and the previous position. Therefore it checks whether a stable position is reached. It is best to choose a value in the range from 0.003 to 0.008. Other values are possible too but probably will either hardly be possible to achieve (if it is too small) or will be reached immediately (if value is too big) and therefore will not have a real meaning. (Important: The calibration state is only classified as sufficient if both - the position accuracy AND the rotation accuracy conditions are met)
 - Rotation Accuracy: While calibration it measures the angle between the current and the previous rotation vector. Therefore it checks whether a stable rotation is reached. It is best to choose a value in the range from 2 to 7 degrees.
 
-### Setup own scene
+### Setup own Scene
 - make sure that the example scene works first - then you can be sure that you have all plugins installed correctly
 - use the Vive Camera Rig Prefab from the vive input utility plugin. It will be the 'view' in your VR headset.
 - attach the Touch Point Calibration Script to the tracker (most likely tracker1)
