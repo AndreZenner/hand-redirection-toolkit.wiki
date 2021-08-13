@@ -121,9 +121,9 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 </p>
 
 ### <a name="GetStarted__TrackerHandCalibration"></a> Vive Tracker Hand Calibration (with Vive Input Utility)
+### Vive Tracker Hand Calibration
 
-
-## Idea
+### Idea
 
 The idea is to be able to track the hand movement using a vive tracker. Therefore you need a tracker and another controller with a touchpad. For the tracker setup look below. Once you started the scene you touch the touchpad of the controller with the fingertip of your index finger. The calibration starts automatically. Repeat the last step until the virtual hand seems to fit to your own hand.  
 ## Setup: Unity Scene
@@ -138,7 +138,7 @@ The idea is to be able to track the hand movement using a vive tracker. Therefor
 - restart the unity editor
 Now your scene should be ready to go. Also take a look at the tracker setup below.
 
-## Setup: Tracker on hand
+### Setup: Tracker on hand
 Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. 
 ![Hand with Vive Tracker](uploads/hand-with-tracker.jpg)
 
