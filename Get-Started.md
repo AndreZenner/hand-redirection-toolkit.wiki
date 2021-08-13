@@ -125,6 +125,8 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 ### Idea
 The idea is to be able to track the hand movement using a vive tracker. This add-on calibrates the virtual hand to your hand for a more realisitic VR experience. You need a tracker and another controller with a touchpad. For the tracker and scene setup look below. Once you started the scene, touch the touchpad of the controller with the fingertip of your index finger. The calibration starts automatically. Repeat the last step until the virtual hand seems to fit to your own hand.  
 
+![Virtual Scene of Hand Calibration](uploads/Virtual-Calibration-Step.jpg)
+
 ### Setup: Unity Scene
 - Make sure you have finished the *Get Started* section above successfully (incl. SteamVR SDK imported into your project)
 - Open the HandCalibration_BodyWarping_VR scene (Assets/ExampleScenes/VR).
