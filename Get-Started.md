@@ -140,10 +140,14 @@ The idea is to be able to track the hand movement using a vive tracker. This add
 Now your scene should be ready to go. Also take a look at the tracker setup below.
 
 ### Setup: Tracker on Hand
-Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. 
+Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. Note: only the red rubber around the tracker is necessary. 
+
 ![Hand with Vive Tracker](uploads/hand-with-tracker.jpg)
 
 ### Variables
+
+![Touch Point Calibration Script variables](uploads/TouchPointCalibrationScriptVariables.jpg)
+
 - Object To Calibrate: the GameObject which you want to calibrate, in our case the child RightHand of RealHand
 (Important: the pivot has to be at the fingertip of the index finger, that is why we used Right Hand instead of Real Hand)
 - Simulated Hand: The GameObject which is the 'matching' component in the virtual world to the Object To Calibrate (in our example: SimulatedHand)
