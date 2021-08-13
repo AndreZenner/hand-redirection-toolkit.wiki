@@ -119,3 +119,46 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 <p>
   <img width="360"  src="uploads/BodyWarping_Zenner_Regitz_Krueger_BSHR.PNG">
 </p>
+
+## <a name="GetStarted__TrackerHandCalibration"></a> Vive Tracker Hand Calibration (with Vive Input Utility)
+
+### Idea
+The idea is to be able to track the hand movement using a vive tracker. This add-on calibrates the virtual hand to your hand for a more realisitic VR experience. You need a tracker and another controller with a touchpad. For the tracker and scene setup look below. Once you started the scene, touch the touchpad of the controller with the fingertip of your index finger. The calibration starts automatically. Repeat the last step until the virtual hand seems to fit to your own hand.  
+
+![Virtual Scene of Hand Calibration](uploads/Virtual-Calibration-Step.jpg)
+
+### Setup: Unity Scene
+- Make sure you have finished the *Get Started* section above successfully (incl. SteamVR SDK imported into your project)
+- Open the HandCalibration_BodyWarping_VR scene (Assets/ExampleScenes/VR).
+- Import the 
+[Vive Input Utility Plugin](https://assetstore.unity.com/packages/tools/integration/vive-input-utility-64219) from the Asset Store into your project. We used version 1.13.2.
+- Go to the Project Settings, int the left menu at the bottom you find the XR Plugin Management. Click on 'Install XR Plugin Management'. On the following requests:
+   - delete the incompatible versions of Occulus and OpenVR
+   - install Unity XR
+   - generate the action sets for htc_viu (save and generate)
+- restart the unity editor
+Now your scene should be ready to go. Also take a look at the tracker setup below.
+
+### Setup: Tracker on Hand
+Then you place the tracker on the back of your hand and stabilize it (f.e. with a rubber around the hand). Our setup can be seen in the picture below. 
+![Hand with Vive Tracker](uploads/hand-with-tracker.jpg)
+
+### Variables
+- Object To Calibrate: the GameObject which you want to calibrate, in our case the child RightHand of RealHand
+(Important: the pivot has to be at the fingertip of the index finger, that is why we used Right Hand instead of Real Hand)
+- Simulated Hand: The GameObject which is the 'matching' component in the virtual world to the Object To Calibrate (in our example: SimulatedHand)
+- Sphere: the Sphere of the real Hand which is initially placed at the fingertip
+- Touch Pad Name: the name (as string) of the touchpad from the controller you want to use for the touch calibration. As already mentioned above: you need to have a controller with a touchpad. Hint: You find the name of the GameObject in the Controller hierarchy. The scene has to be in 'play mode' since the specific model instances only then get generated.
+- Touch Point Name: the name (as string) of the GameObject which becomes active when touching the touchpad. In our case it is called 'attach' and is visible as a small sphere on the touchpad. The hint from above applies here as well.
+- Remove Object To Calibrate: if selected, the object which needs to be calibrated will not be visible initially. Therefore no confusion occurs because the object is not placed correctly yet. After the first calibration touch the object will appear in a more natural way.
+If not selected, the calibration object will be visible at all times.
+- Remove Tracker After Calibration: If selected, the tracker will automatically disappear when the calibration is sufficient - and appear when it is not. For the conditions when a calibration is classified as sufficient see below. 
+If not selected, the tracker on the back of the hand will be visible at all times.  
+- Position Accuracy: While calibration it measures the difference between the current and the previous position. Therefore it checks whether a stable position is reached. It is best to choose a value in the range from 0.003 to 0.008. Other values are possible too but probably will either hardly be possible to achieve (if it is too small) or will be reached immediately (if value is too big) and therefore will not have a real meaning. (Important: The calibration state is only classified as sufficient if both - the position accuracy AND the rotation accuracy conditions are met)
+- Rotation Accuracy: While calibration it measures the angle between the current and the previous rotation vector. Therefore it checks whether a stable rotation is reached. It is best to choose a value in the range from 2 to 7 degrees.
+
+### Setup own Scene
+- make sure that the example scene works first - then you can be sure that you have all plugins installed correctly
+- use the Vive Camera Rig Prefab from the vive input utility plugin. It will be the 'view' in your VR headset.
+- attach the Touch Point Calibration Script to the tracker (most likely tracker1)
+- attach all variables as mentioned above. Please also carefully read the hints and additional information given there.
