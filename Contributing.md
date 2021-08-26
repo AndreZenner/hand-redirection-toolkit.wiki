@@ -1,4 +1,4 @@
-### Pushing Changes to the HaRT Repro
+### Pushing Changes to the HaRT Repository
 #### Important
 before pushing:
 - open ..\HaRT\Packages\manifest
