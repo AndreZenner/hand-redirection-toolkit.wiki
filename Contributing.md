@@ -1,8 +1,8 @@
 ### Pushing Changes to the HaRT Repro
 #### Important
 - before pushing:
- - open ..\HaRT\Packages\manifest
- - delete the following line
+  - open ..\HaRT\Packages\manifest
+  - delete the following line
     "com.valvesoftware.unity.openvr": "file:../Assets/SteamVR/OpenVRUnityXRPackage/Editor/com.valvesoftware.unity.openvr-1.1.4.tgz",
  otherwise it is not possible to open the unity project, since the file is created only after SteamVR is imported
 
