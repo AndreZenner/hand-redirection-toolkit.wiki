@@ -54,10 +54,15 @@ When adding the packages the layer sortings get lost. Therefore some gameObjects
 
 **Solution:**  
 
-Go into the `Physical Cube` prefab and select the `Physical Object` layer.  
-Go into the `Player` prefab. Go to the `Real Hand` / `Virtual Hand` and select the *Physical Hand* / *Virtual Hand* Layer.   
+1. Go into the `Physical Cube` prefab and select the `Physical Object` layer.  
+
+2. Go into the `Player` prefab. Go to the `Real Hand` / `Virtual Hand` and select the *Physical Hand* / *Virtual Hand* Layer.   
 Then press *yes* to apply it to *all children*.  
-Go to the `Real Camera` / `Virtual Camera` (child of corresponding hand). Open the prefab, *check the physical elements and uncheck the virtual & visualization elements* / *uncheck the physical & visualization elements and check the virtual elements*.  
+![Real-hand-inspector-layer](https://github.com/AndreZenner/hand-redirection-toolkit/blob/master/pics/package-layer.PNG)  
+![appl-to-all-children](https://github.com/AndreZenner/hand-redirection-toolkit/blob/master/pics/change-children.PNG)  
+
+3. Go to the `Real Camera` / `Virtual Camera` (child of corresponding hand). Open the prefab, *check the physical elements and uncheck the virtual & visualization elements* / *uncheck the physical & visualization elements and check the virtual elements*.  
+![culling-mask-camera](https://github.com/AndreZenner/hand-redirection-toolkit/blob/master/pics/camera-cullingmask.PNG)
 
 
 
