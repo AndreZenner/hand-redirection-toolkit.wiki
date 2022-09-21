@@ -5,7 +5,7 @@ In this section, we will give you a very short introduction to the toolkit by gu
 - Unity Version 2019.4 (recommended)
 - The HaRT_core package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
 - The [Unity Steam VR Package](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647#content) and install the [Unity Steam VR Modules](https://valvesoftware.github.io/steamvr_unity_plugin/)
-- Optional if used with Leap Motion: The [Unity Leap Modules](https://developer.leapmotion.com/unity) ([Additional help](https://leapmotion.github.io/UnityModules/index.html))
+- Optional if used with Leap Motion: The [Unity Leap Modules](https://github.com/ultraleap/UnityPlugin/releases/tag/UM-4.7.1) (Version 4.7.1)  
 - Optional if using Vive Pro Eye with eye tracking: [SRAnipal SDK](https://developer.vive.com/resources/vive-sense/sdk/vive-eye-and-facial-tracking-sdk/) ([Additional help](https://forum.vive.com/topic/5642-sranipal-getting-started-steps/))
 
 # Get Started with Our Test Scene
@@ -87,8 +87,8 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 ### Leap Motion
 
 - Make sure you have finished the *Get Started* section above successfully
-- Download and install the [Unity Leap Modules](https://github.com/ultraleap/UnityPlugin/releases/tag/UM-4.7.1)   (Version 4.7.1)
-- Import the `Core.unitypackage` that you downloaded from Leap
+- Download and install the [Unity Leap Modules](https://github.com/ultraleap/UnityPlugin/releases/tag/UM-4.7.1) (Version 4.7.1)  
+- Import the `Core.unitypackage` that you downloaded from Leap  
 - Fix the thrown script error (hotkeys script) from the Leap package as described in the error message  
 - Download the HaRT_Leap package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
 - Import the hrt_Leap Unity package into your existent Unity project: Asset->Import->CustomPackage -> HaRT_Leap
