@@ -24,7 +24,7 @@ In this section, we will give you a very short introduction to the toolkit by gu
   - Virtual/Object <br>
   - Visualization <br>
 
-![Layer Setup](uploads/GetStarted_LayerSetup.png "Layer Setup")
+![layer setup](https://github.com/AndreZenner/hand-redirection-toolkit/blob/master/pics/layers.PNG)  
 
 #### Open the Test Scene 
 
