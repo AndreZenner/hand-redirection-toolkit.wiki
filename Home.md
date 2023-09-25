@@ -5,6 +5,7 @@
 Here you can find an introduction to the toolkit, documentation, and guides for some scenarios. See the sidebar on the right for more information and generated class documentation.
 
 This toolkit was created by Hannah Kriegler as part of a Bachelor Thesis at the [Ubiquitous Media Technology Lab](https://umtl.cs.uni-saarland.de/) ([Saarland University](https://www.uni-saarland.de/start.html)), advised by [André Zenner](https://umtl.cs.uni-saarland.de/people/andre-zenner.html).
+The toolkit is further maintained by Chiara Karr and André Zenner.
 
 # Paper
 
