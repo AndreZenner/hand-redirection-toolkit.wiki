@@ -104,8 +104,8 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 - Make sure you have finished the *Get Started* section above successfully (incl. SteamVR SDK imported into your project)
 - Download the `SRAnipalInstaller` and the SRAnipal SDK from the [Developer Vive Page](https://developer.vive.com/resources/vive-sense/sdk/vive-eye-and-facial-tracking-sdk/). You have to create an HTC Vive Account in order to download the files. You can find instructions to help you get started in the following Forum Post: [Getting Started Steps](https://forum.vive.com/topic/5642-sranipal-getting-started-steps/).
 - Run the `SRAnipalInstaller`, extract the files from `SDK.zip` and import the `Vive-SRanipal-Unity-Plugin.unitypackage` from `SDK/02_Unity`.
-- Download the `HaRT_VR_BlinkSuppressedHandRedirection.unitypackage` from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit#downloads)
-- Import the `HaRT_VR_BlinkSuppressedHandRedirection.unitypackage` into your Unity project: `Assets -> Import-> CustomPackage -> HaRT_VR_BlinkSuppressedHandRedirection`
+- Download the `HaRT_BSHR.unitypackage` from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit#downloads)
+- Import the `HaRT_BSHR.unitypackage` into your Unity project: `Assets -> Import-> CustomPackage -> HaRT_BSHR`
 - You have different options to setup the scene:
   - Either run the example scene at `Assets -> Example Scenes -> VR -> BlinkSuppressedHandRedirection`
   - Or perform a manual setup: 
