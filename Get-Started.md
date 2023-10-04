@@ -2,7 +2,7 @@ In this section, we will give you a very short introduction to the toolkit by gu
 
 # Requirements
 
-- Unity Version 2021.3.5f1 (recommended)
+- Unity Version 2021.3.7f1 (recommended)
 - The HaRT_core package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
 - The [Unity Steam VR Package](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647#content) and install the [Unity Steam VR Modules](https://valvesoftware.github.io/steamvr_unity_plugin/)
 - Optional if used with Leap Motion: The [Unity Leap Modules](https://github.com/ultraleap/UnityPlugin/releases/tag/UM-4.7.1) (Version 4.7.1)  
