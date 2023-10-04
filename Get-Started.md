@@ -6,7 +6,7 @@ In this section, we will give you a very short introduction to the toolkit by gu
 - The HaRT_core package from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit)
 - The [Unity Steam VR Package](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647#content) and install the [Unity Steam VR Modules](https://valvesoftware.github.io/steamvr_unity_plugin/)
 - Optional if used with Leap Motion: The [Unity Leap Modules](https://github.com/ultraleap/UnityPlugin/releases/tag/UM-4.7.1) (Version 4.7.1)  
-- Optional if using Vive Pro Eye with eye tracking: [SRAnipal SDK](https://developer.vive.com/resources/vive-sense/sdk/vive-eye-and-facial-tracking-sdk/) ([Additional help](https://forum.vive.com/topic/5642-sranipal-getting-started-steps/))
+- Optional if using Vive Pro Eye with eye tracking: [SRAnipal SDK](https://developer.vive.com/resources/vive-sense/eye-and-facial-tracking-sdk/download/archive/1_3_3_0/?_gl=1*1wnbe19*_ga*MTM5MzQxMTk4NC4xNjM2NjI4NTE4*_ga_68NRVQF2CG*MTY5NjQyNTU4NC42LjEuMTY5NjQyNTYxNi4yOC4wLjA.) (Version 1.3.3.0) ([Additional help](https://forum.vive.com/topic/5642-sranipal-getting-started-steps/))
 
 # Get Started with Our Test Scene
 
