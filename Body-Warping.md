@@ -19,6 +19,7 @@ In our toolkit, we implemented various approaches:
 - [Zenner and Krüger (Original Approach)](#zenner-and-krüger-original-approach)
 - [Zenner and Krüger (Target-Based Approach)](#zenner-and-krüger-target-based-approach)
 - [Zenner, Regitz, & Krüger (Blink-Suppressed Hand Redirection)](#blink-suppressed-hand-redirection-algorithm-by-zenner-regitz-krüger)
+- [Zenner, Karr, Feick, Ariza, & Krüger (Saccadic & Blink-Suppressed Hand Redirection)](#saccadic-blink-suppressed-hand-redirection-algorithm-by-zenner-karr-feick-ariza-krüger)
 
 ## Azmandian et al. 
 [![Mermaidgraph Body Warping Azmandian et al.](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMxIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcblxuJSVjbGFzc0RlZlxuY2xhc3NEZWYgY2xhc3NDdXJyZW50IGZpbGw6IzljYzdjZTtcblxuJSVmbG93Y2hhcnRcbkJbLi4uXSAtLT5cbkNbQm9keSBXYXJwaW5nXVxuXG5DIC0tPiBDMVtBem1hbmRpYW4gZXQgYWwuXVxuQyAtLT4gQzJbQ2hlbmcgZXQgYWwuXVxuQyAtLT4gQzNbSGFuIGV0IGFsLl1cbkMgLS0-IEM0W1plbm5lciAmIEtyw7xnZXJdXG5cbiUlU3R5bGVcbmNsYXNzIEMxIGNsYXNzQ3VycmVudDtcbiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0IiwidGhlbWVWYXJpYWJsZXMiOnsibm9kZUJvcmRlciI6IiM5NDk0OTIiLCJub2RlVGV4dENvbG9yIjoiIzI3NDA1OSJ9fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)
@@ -508,5 +509,24 @@ Please see instructions on the Get Started Page: [Blink-Suppressed Hand Redirect
 [1] A. Zenner, K. P. Regitz and A. Krüger, "Blink-Suppressed Hand Redirection," 2021 IEEE Virtual Reality and 3D User Interfaces (VR), 2021, pp. 75-84, doi: https://doi.org/10.1109/VR50410.2021.00028
 
 [2] A. Zenner and A. Krüger, "Estimating Detection Thresholds for Desktop-Scale Hand Redirection in Virtual Reality," 2019 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), 2019, pp. 47-55, doi: 10.1109/VR.2019.8798143.
+
+
+
+## Saccadic & Blink-Suppressed Hand Redirection Algorithm by Zenner, Karr, Feick, Ariza, & Krüger
+  
+Saccadic & Blink-Suppressed Hand Redirection (SBHR) is the most recent algorithm addded to the HaRT. The algorithm is based on the body-warping algorithm by Cheng et al., but combines gradual warping with both blink- and saccade-induced hand offsets.
+
+<!-- [Click here to see a video about the technique](TODO LINK) -->
+
+<p align="center">
+  <img width="1200"  src="uploads/SBHR-concept-sketch-v7.jpg">
+</p>
+
+### How the algorithm works
+For all the details about the technique, please see the description in our [paper](https://doi.org/10.1145/3613904.3642073).
+
+**How to integrate the technique into the Unity Project:**
+
+Please see instructions on the Get Started Page: [Saccadic & Blink-Suppressed Hand Redirection](Get-started#GetStarted__SBHR) 
 
 [Back to top](#implementations)
