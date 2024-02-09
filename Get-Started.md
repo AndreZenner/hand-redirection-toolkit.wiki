@@ -23,8 +23,9 @@ In this section, we will give you a very short introduction to the toolkit by gu
   - Virtual/Hand <br>
   - Virtual/Object <br>
   - Visualization <br>
+  - Intersection <br>
 
-![layer setup](https://github.com/AndreZenner/hand-redirection-toolkit/blob/master/pics/layers.PNG)  
+![layer setup](uploads/layers.png)  
 
 #### Open the Test Scene 
 
@@ -60,7 +61,26 @@ You can now continue with more [Tutorials](Tutorials) or try to play with some s
 
 The HaRT_core package includes all important files to run the toolkit with or without VR.
 
-To use the toolkit in VR:
+#### Import SteamVR
+
+After importing SteamVR, you will be asked whether you want to accept the recommended project settings for SteamVR. Click on *Accept all*. 
+
+![Recommended Settings](uploads/SteamVRSetup/ValveSteamVRUnitySettings.png)    
+
+Click on *Window* and open the *SteamVR Input*. Click on *yes* in the new pop-up window to import the SteamVR Example Input File.  
+
+![SteamVR Example Actions?](uploads/SteamVRSetup/SteamVRexample-file-input.png)    
+
+Click on *save and generate* in the SteamVR Input window. 
+
+![SteamVR Input actions generate](uploads/SteamVRSetup/SteamVRInputWindowGenerate.png)    
+
+However, if you did not generate the SteamVR action set yourself, when starting the scene (and the headset is connected correctly), SteamVR Input will automatically ask you to import the action set. Then select the answers as described above.  
+
+![SteamVR actions?](uploads/SteamVRSetup/SteamVRactions.png)    
+
+
+### Use the toolkit in VR
 
 **Option 1:**
 
@@ -84,7 +104,7 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 - Hit spacebar to activate the redirection if it is one of our example scenes
 - Redirect in VR!
 
-### Leap Motion
+## Leap Motion
 
 - Make sure you have finished the *Get Started* section above successfully
 - Download and install the [Unity Leap Modules](https://github.com/ultraleap/UnityPlugin/releases/tag/UM-4.7.1) (Version 4.7.1)  
@@ -99,7 +119,7 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 ![Leap selection](uploads/tutorial/tut_SelectLeapMovement.gif)
 
 
-### <a name="GetStarted__BSHR"></a> Blink-Suppressed Hand Redirection (VR Example with SRAnipal)
+## <a name="GetStarted__BSHR"></a> Blink-Suppressed Hand Redirection (VR Example with SRAnipal)
 
 - Make sure you have finished the *Get Started* section above successfully (incl. SteamVR SDK imported into your project)
 - Download the `SRAnipalInstaller` and the SRAnipal SDK from the [Developer Vive Page](https://developer.vive.com/resources/vive-sense/sdk/vive-eye-and-facial-tracking-sdk/). You have to create an HTC Vive Account in order to download the files. You can find instructions to help you get started in the following Forum Post: [Getting Started Steps](https://forum.vive.com/topic/5642-sranipal-getting-started-steps/).
@@ -120,6 +140,54 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 <p>
   <img width="360"  src="uploads/BodyWarping_Zenner_Regitz_Krueger_BSHR.PNG">
 </p>
+
+## <a name="GetStarted__SBHR"></a> Saccadic -& Blink-Suppressed Hand Redirection (VR Example with SRAnipal)
+
+*The **Saccadic -& Blink-Suppressed Hand Redirection** applies instantaneous hand offsets during detected saccades/ blinks while applying continuous Hand Redirection otherwise*. Larger instantaneous hand offsets remain unnoticed during saccades/ blinks due to *Change Blindness*. Due to this visual phenomenon *larger offsets remain unnoticed*. 
+As revealed in a psychophysical study, the applicable hand offset during saccades depends on the angle between the saccade direction and hand offset direction (Saccade Offset Angle). Therefore, the ThresholdFunction calculates the matching hand offset amount to the current Saccade Offset Angle for the ideal performance.  
+
+- Download the `HaRT_SBHR.unitypackage` from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit#downloads)
+
+![SBHR Inspector](uploads/SBHR/SBHR.PNG)    
+
+
+### SBHR Passive
+- Run the non-VR example scene at `Assets -> Example Scenes -> SBHRExample`
+- no further requirements
+
+*Procedure:* 
+- saccades/ blinks are simulated externally with the keyboard (leftShift/ rightShift)
+- random SaccadeOffsetAngle simulated
+- instantaneous offset applied
+
+### SBHR 
+- Run the VR example scene at `Assets -> Example Scenes -> VR -> SBHRExample`
+
+*Requirements*: 
+- VR headset with eye-tracking
+- SteamVR (help: *Get Started*)
+- SRAnipal (Version 1.3.3.0) (help: *Blink-Suppressed Hand Redirection*)
+
+*Features*:
+- *Saccade -& Blink Detection* (for further details see our [Saccade Detection Algorithm](https://github.com/AndreZenner/saccade-detection#saccade-detection))
+- *Threshold Function* calculates the ideal hand offset magnitude for the current Saccade Offset Angle
+- Simulation can be activated by selecting `Simulate Events with the Keyboard` in the `Saccade Detection`
+
+![Saccade Detection Inspector](uploads/SBHR/SaccadeDetection.PNG)  
+![Threshold Function Inspector](uploads/SBHR/ThresholdFunction.PNG)    
+
+*Procedure*
+Saccade/ Blink detections are automatically transferrred to the SBHR
+The IntersectionManager calculates the current Saccade Offset Angle 
+The SBHR applies the ideal instantaneous hand offset
+
+*Requirements for a new Scene*: 
+see example scenes
+- `SBHR Prefab` (default attached: Saccade Detection, Threshold Function)
+- `IntersectionManager Prefab` attached to the MainCamera (VR Camera)
+
+![IntersectionManager Inspector](uploads/SBHR/IntersectionManager.PNG)    
+
 
 ## <a name="GetStarted__TrackerHandCalibration"></a> Vive Tracker Hand Calibration (with Vive Input Utility)
 
