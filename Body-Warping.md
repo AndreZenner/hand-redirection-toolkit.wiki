@@ -512,7 +512,7 @@ Please see instructions on the Get Started Page: [Blink-Suppressed Hand Redirect
 
 
 
-## Saccadic & Blink-Suppressed Hand Redirection Algorithm by Zenner, Karr, Feick, Ariza, & Krüger
+## Saccadic and Blink-Suppressed Hand Redirection Algorithm by Zenner, Karr, Feick, Ariza, Krüger
   
 Saccadic & Blink-Suppressed Hand Redirection (SBHR) is the most recent algorithm addded to the HaRT. The algorithm is based on the body-warping algorithm by Cheng et al., but combines gradual warping with both blink- and saccade-induced hand offsets.
 
