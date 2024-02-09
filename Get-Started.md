@@ -141,9 +141,9 @@ _Important: after starting the scene, please remember to switch the `Movement` o
   <img width="360"  src="uploads/BodyWarping_Zenner_Regitz_Krueger_BSHR.PNG">
 </p>
 
-## <a name="GetStarted__SBHR"></a> Saccadic -& Blink-Suppressed Hand Redirection (VR Example with SRAnipal)
+## <a name="GetStarted__SBHR"></a> Saccadic & Blink-Suppressed Hand Redirection (VR Example with SRAnipal)
 
-*The **Saccadic -& Blink-Suppressed Hand Redirection** applies instantaneous hand offsets during detected saccades/ blinks while applying continuous Hand Redirection otherwise*. Larger instantaneous hand offsets remain unnoticed during saccades/ blinks due to *Change Blindness*. Due to this visual phenomenon *larger offsets remain unnoticed*. 
+*The **Saccadic & Blink-Suppressed Hand Redirection** applies instantaneous hand offsets during detected saccades/ blinks while applying continuous Hand Redirection otherwise*. Larger instantaneous hand offsets remain unnoticed during saccades/ blinks due to *Change Blindness*. Due to this visual phenomenon *larger offsets remain unnoticed*. 
 As revealed in a psychophysical study, the applicable hand offset during saccades depends on the angle between the saccade direction and hand offset direction (Saccade Offset Angle). Therefore, the ThresholdFunction calculates the matching hand offset amount to the current Saccade Offset Angle for the ideal performance.  
 
 - Download the `HaRT_SBHR.unitypackage` from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit#downloads)
@@ -151,7 +151,7 @@ As revealed in a psychophysical study, the applicable hand offset during saccade
 ![SBHR Inspector](uploads/SBHR/SBHR.PNG)    
 
 
-### SBHR Passive
+### SBHR Passive (No Eye Tracking Required)
 - Run the non-VR example scene at `Assets -> Example Scenes -> SBHRExample`
 - no further requirements
 
@@ -160,7 +160,7 @@ As revealed in a psychophysical study, the applicable hand offset during saccade
 - random SaccadeOffsetAngle simulated
 - instantaneous offset applied
 
-### SBHR 
+### SBHR (Eye Tracking Required)
 - Run the VR example scene at `Assets -> Example Scenes -> VR -> SBHRExample`
 
 *Requirements*: 
@@ -169,7 +169,7 @@ As revealed in a psychophysical study, the applicable hand offset during saccade
 - SRAnipal (Version 1.3.3.0) (help: *Blink-Suppressed Hand Redirection*)
 
 *Features*:
-- *Saccade -& Blink Detection* (for further details see our [Saccade Detection Algorithm](https://github.com/AndreZenner/saccade-detection#saccade-detection))
+- *Saccade- & Blink Detection* (for further details see our [Saccade Detection Algorithm](https://github.com/AndreZenner/saccade-detection#saccade-detection))
 - *Threshold Function* calculates the ideal hand offset magnitude for the current Saccade Offset Angle
 - Simulation can be activated by selecting `Simulate Events with the Keyboard` in the `Saccade Detection`
 
