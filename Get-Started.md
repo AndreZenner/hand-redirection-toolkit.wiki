@@ -143,7 +143,7 @@ _Important: after starting the scene, please remember to switch the `Movement` o
 
 ## <a name="GetStarted__SBHR"></a> Saccadic & Blink-Suppressed Hand Redirection (VR Example with SRAnipal)
 
-*The **Saccadic -& Blink-Suppressed Hand Redirection** applies instantaneous hand offsets during detected saccades/ blinks while applying continuous Hand Redirection otherwise*. Larger instantaneous hand offsets remain unnoticed during saccades/ blinks due to *Change Blindness*. Due to this visual phenomenon *larger offsets remain unnoticed*. 
+*The **Saccadic & Blink-Suppressed Hand Redirection** applies instantaneous hand offsets during detected saccades/ blinks while applying continuous Hand Redirection otherwise*. Larger instantaneous hand offsets remain unnoticed during saccades/ blinks due to *Change Blindness*. Due to this visual phenomenon *larger offsets remain unnoticed*. 
 As revealed in a psychophysical study, the applicable hand offset during saccades depends on the angle between the saccade direction and hand offset direction (Saccade Offset Angle). Therefore, the ThresholdFunction calculates the matching hand offset amount to the current Saccade Offset Angle for the ideal performance.  
 
 - Download the `HaRT_SBHR.unitypackage` from our [github page](https://github.com/AndreZenner/hand-redirection-toolkit#downloads)
