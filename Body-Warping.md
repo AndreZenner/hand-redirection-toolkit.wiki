@@ -516,7 +516,8 @@ Please see instructions on the Get Started Page: [Blink-Suppressed Hand Redirect
   
 Saccadic & Blink-Suppressed Hand Redirection (SBHR) is the most recent algorithm addded to the HaRT. The algorithm is based on the body-warping algorithm by Cheng et al., but combines gradual warping with both blink- and saccade-induced hand offsets.
 
-<!-- [Click here to see a video about the technique](TODO LINK) -->
+[Click here to see a video about the technique](https://youtu.be/0_SXx4e2rKw?feature=shared)
+[Click here for a talk about the technique](https://youtu.be/hDbSS6cZOhA?feature=shared)
 
 <p align="center">
   <img width="1200"  src="uploads/SBHR-concept-sketch-v7.jpg">
@@ -528,5 +529,9 @@ For all the details about the technique, please see the description in our [pape
 **How to integrate the technique into the Unity Project:**
 
 Please see instructions on the Get Started Page: [Saccadic & Blink-Suppressed Hand Redirection](Get-started#GetStarted__SBHR) 
+
+**More information:**
+
+[1] André Zenner, Chiara Karr, Martin Feick, Oscar Ariza, and Antonio Krüger. 2024. Beyond the Blink: Investigating Combined Saccadic &amp; Blink-Suppressed Hand Redirection in Virtual Reality. In Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '24). Association for Computing Machinery, New York, NY, USA, Article 750, 1–14. https://doi.org/10.1145/3613904.3642073
 
 [Back to top](#implementations)
